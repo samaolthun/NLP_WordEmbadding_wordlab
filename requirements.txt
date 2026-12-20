@@ -1,0 +1,22 @@
+# WordLab - Python Dependencies (compatible with Python 3.12)
+
+# Interactive web application framework
+streamlit>=1.49.0,<2.0
+
+# Pretrained GloVe embedding loader
+gensim==4.3.3
+
+# Numerical and scientific computing
+# Pinned for compatibility with gensim 4.3.3 on Python 3.12
+numpy>=1.26.4,<2.0
+scipy>=1.11.4,<1.14.0
+
+# Table & dataframe backend pinned for NumPy 1.x compatibility
+pandas>=2.2.0,<2.3
+pyarrow>=15.0.0,<19.0.0
+
+# Dimensionality reduction (PCA and t-SNE)
+scikit-learn>=1.4.2,<1.6
+
+# Interactive visualizations
+plotly>=5.22.0,<6.0
